@@ -1,0 +1,6 @@
+{
+  "name": "Allowance Tracker for Boarding-House Students",
+  "description": "Full-stack weekly allowance, unexpected expense (biglaang gastos), low-balance SMS nudge, and consented parent Messenger summary platform for boarding-house students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
